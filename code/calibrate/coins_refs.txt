@@ -1,0 +1,25 @@
+# Puntos de referencia para coins.png (800x600)
+# Referencia: esquinas de la tarjeta (tarjeta ISO 7810: 85.6 mm x 54 mm)
+# Formato: pixel_u  pixel_v  mundo_X  mundo_Y
+# Unidades del mundo real: milímetros (mm)
+# Sistema de coordenadas: esquina inferior-izquierda de la tarjeta = (0,0)
+#                         X hacia la derecha  Y hacia arriba
+
+# esquina inferior-izquierda de la tarjeta
+506  560   0.0   0.0
+
+# esquina inferior-derecha
+624  311   85.6  0.0
+
+# esquina superior-derecha
+466  257   85.6  54.0
+
+# esquina superior-izquierda
+324  463   0.0   54.0
+
+# Punto adicional: marca del 0 cm en la regla (mejora la homografía)
+# Descomenta si puedes identificarlo con precisión
+# 92  312   -220.0   80.0
+
+# Punto adicional: marca del 15 cm en la regla
+# 415  288   -70.0  80.0

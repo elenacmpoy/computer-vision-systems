@@ -1,0 +1,29 @@
+# Puntos de referencia para gol-eder.png (402x235)
+# Referencia: esquinas del área de penalti y punto de penalti
+# Formato: pixel_u  pixel_v  mundo_X  mundo_Y
+# Unidades del mundo real: metros (m)
+#
+# Sistema de coordenadas:
+#   Origen = esquina izquierda del área en la línea de gol
+#   X: a lo largo de la línea de gol (hacia la derecha, 40.32 m en total)
+#   Y: profundidad dentro del campo (16.5 m hasta la línea del área)
+#
+# Dimensiones reales del área de penalti (reglamento FIFA):
+#   Anchura: 40.32 m  (= 2×16.5 m flancos + 7.32 m portería)
+#   Profundidad: 16.5 m
+#   Punto de penalti: (20.16, 11.0)  -- centro horizontal, 11 m de profundidad
+
+# esquina izquierda del área en la línea de gol
+# 17   196   0.0    0.0
+
+# esquina derecha del área en la línea de gol
+118  107   40.32  0.0
+
+# esquina derecha del área en la línea del área (lejos de la portería)
+320  119   40.32  16.5
+
+# esquina izquierda del área en la línea del área (lejos de la portería)
+31   224   0.0    16.5
+
+# punto de penalti (referencia adicional, mejora precisión)
+126  154   20.16  11.0

@@ -1,0 +1,7 @@
+names:
+  0: mano
+  1: libro
+path: /home/elenacmpoy/Escritorio/umucv-master/umucv/code/DL/mytrain
+test: train
+train: train
+val: val

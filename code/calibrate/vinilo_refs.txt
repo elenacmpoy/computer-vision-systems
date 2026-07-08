@@ -1,0 +1,19 @@
+# Referencias para rectificación de carátula de vinilo 31x31 cm
+# Formato: pixel_u  pixel_v  mundo_X  mundo_Y
+# Unidades del mundo real: centímetros (cm)
+# Sistema de coordenadas:
+#   Origen = esquina superior izquierda
+#   X hacia la derecha, Y hacia abajo
+
+# Esquina superior izquierda
+25   473    0     0
+
+# Esquina superior derecha
+350  314    31    0
+
+# Esquina inferior derecha
+733  376    31    31
+
+# Esquina inferior izquierda
+676  653    0     31
+

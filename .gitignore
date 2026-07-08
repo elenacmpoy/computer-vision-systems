@@ -1,0 +1,23 @@
+# secrets — never commit
+token.env
+*.env
+
+# heavy media / datasets (course test images, recorded clips, training data)
+images/
+code/bot/motion_clips/
+code/carnet/
+code/DL/mytrain/train/
+code/DL/mytrain/val/
+*.avi
+*.mp4
+*.mjpg
+
+# model weights (downloadable)
+*.pt
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/

@@ -1,0 +1,36 @@
+# Referencias para rectificación de dos marcos 39x29 cm
+# Formato: pixel_u  pixel_v  mundo_X  mundo_Y
+# Unidades: centímetros (cm)
+# Sistema de coordenadas:
+#   Origen = esquina superior izquierda del marco superior
+#   X hacia la derecha, Y hacia abajo
+
+# --- MARCO 1 (superior) ---
+
+# Esquina superior izquierda
+286   62     0     0
+
+# Esquina superior derecha
+628    8    39     0
+
+# Esquina inferior derecha
+614   308    39    29
+
+# Esquina inferior izquierda
+285   302     0    29
+
+
+# --- MARCO 2 (inferior) ---
+
+# Esquina superior izquierda
+277   305     0    29
+
+# Esquina superior derecha
+606   313    39    29
+
+# Esquina inferior derecha
+584   618    39    58
+
+# Esquina inferior izquierda
+249   550     0    58
+

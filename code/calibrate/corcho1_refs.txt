@@ -1,0 +1,20 @@
+# Referencias para rectificación de corcho1 39x29 cm
+# Formato: pixel_u  pixel_v  mundo_X  mundo_Y
+# Unidades: centímetros (cm)
+# Sistema de coordenadas:
+#   Origen = esquina superior izquierda del marco superior
+#   X hacia la derecha, Y hacia abajo
+
+# --- CORCHO SUPERIOR 1  ---
+
+# Esquina superior izquierda
+286   62     0     0
+
+# Esquina superior derecha
+628    8    39     0
+
+# Esquina inferior derecha
+614   308    39    29
+
+# Esquina inferior izquierda
+285   302     0    29
